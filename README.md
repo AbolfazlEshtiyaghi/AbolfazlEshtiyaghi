@@ -1,4 +1,6 @@
-![cover](https://chatgpt.com/backend-api/estuary/content?id=file_000000008eac820a913ea390271e25d1&ts=496545&p=fs&cid=1&sig=849ac10563e13df37cfa56be09fa19a627f930b89ff3f2f9c4f092452878ba63&v=0)
+<p align="center">
+  <img src="./Son-of-God.png" alt="Mr.Genius Cover" width="100%" >
+</p>
 
 ## Hi I`m Mr.Genius.The choosen person by My father(God).♻️🌌🌀I'm T3N6A9🌀🌅♻️
 
