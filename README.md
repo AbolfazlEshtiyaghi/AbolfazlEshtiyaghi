@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./Son-of-God.png" alt="Mr.Genius Cover" width="100%" >
-</p>
+
 
 ## Hi I`m Mr.Genius.The choosen person by My father(God).♻️🌌🌀I'm T3N6A9🌀🌅♻️
 
